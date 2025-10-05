@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <title>Convertexto</title>
+</head>
+<body>
+    <header>
+        <img src="Logo_dark-removebg.png">
+    </header>
+
+    <div class="pagina-inicial">
+        <div class="menu-inicial">
+            <ul>
+                <li><a href="index.html">FORMATAR TEXTO</a></li>
+                <li><a href="morse.html">CÓDIGO MORSE</a></li>
+                <li><a href="binary.html">CÓDIGO BINÁRIO</a></li>
+                <li><a href="octal.html">CÓDIGO OCTAL</a></li>
+                <li><a href="hexa.html">HEXADECIMAL</a></li>
+            </ul>
+        </div>
+
+        <div class="interacao">
+            <h2>Insira o texto ou código octal no campo abaixo e use os botões para converter</h2>
+            <textarea style="height: 100px; width: 97%; resize: vertical" autofocus id="texto"></textarea>
+
+            <ul>
+                <button id="btnTexto">Texto</button>
+                <button id="btnOctal">Octal</button>
+            </ul>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="octal.js"></script>
+</body>
+</html>

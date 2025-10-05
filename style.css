@@ -1,0 +1,60 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{    
+    background-color: #0c27b0;
+    box-shadow: 0 0 1rem black;
+    display: flex;
+    height: 60px;    
+    justify-content: center;
+}
+
+.pagina-inicial{
+    display: flex;
+}
+
+.menu-inicial li{
+    background-color: #2e3dc4;
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+    padding: 10px 8px;    
+    text-align: center;    
+    width: 200px;
+    list-style: none;
+}
+
+.menu-inicial a{
+    background-color: #2e3dc4;
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+    padding: 10px 8px;    
+    text-align: center;    
+    width: 200px;
+    list-style: none;
+}
+
+.interacao ul{
+    padding: 0px;
+}
+
+.interacao button{
+    background-color: #5053d8;
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+    padding: 10px 8px;    
+    text-align: center;    
+    width: 150px;
+    list-style: none;
+}
